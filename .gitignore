@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Claude Code 内部
+.claude/
+
+# 子仓库
+my-first-repo/
+
+# 空占位文件
+品牌视觉规范文件
+语言规范
